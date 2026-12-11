@@ -17,6 +17,8 @@ I'm fine w anything as long as you're not being rude.
 Azuretime means everything to me (ᵕ—ᴗ—)
 
 <div align="center">
+<img src="Khong_Co_Tieu_e720_20261212005339 (1).png" width="1000>
+ </div>
   
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Christmas+Cross&pause=1000&color=56378E&width=435&lines=+%E2%80%94+++%F0%9D%96%A5%F0%9D%97%8B%F0%9D%97%88%F0%9D%97%86+%F0%9D%97%8D%F0%9D%97%81%F0%9D%96%BE+depths+%2C+%CE%B9+%F0%9D%96%BA%F0%9D%97%8B%F0%9D%97%82%F0%9D%97%8C%F0%9D%96%BE+%F0%9D%96%BA%F0%9D%97%80%F0%9D%96%BA%F0%9D%97%82%F0%9D%97%87+!)](https://git.io/typing-svg)
 <div align="center">
