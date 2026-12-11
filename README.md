@@ -1,16 +1,3 @@
 <div align="center">
 
-<p><font color="#A855F7">
-— 𝖥𝗋𝗈𝗆 𝗍𝗁𝖾 𝖽𝖾𝗉𝗍𝗁𝗌 , ι 𝖺𝗋𝗂𝗌𝖾 𝖺𝗀𝖺𝗂𝗇 !
-</font>
-</p>
-
-<br>
-
-<p>
-<font color="#7E22CE">
-𝖸𝗈𝗎 𝗐𝗂𝗅𝗅 𝖺𝗅𝗅 𝗉𝖺𝗒 𝗂𝗇 𝖻𝗅𝗈𝗈𝖽 , 𝖳𝖤𝖭 𝖥𝖮𝖫𝖣 !
-</font>
-</p>
-
-</div>
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Christmas+Cross&pause=1000&color=56378E&width=435&lines=+%E2%80%94+++%F0%9D%96%A5%F0%9D%97%8B%F0%9D%97%88%F0%9D%97%86+%F0%9D%97%8D%F0%9D%97%81%F0%9D%96%BE+depths+%2C+%CE%B9+%F0%9D%96%BA%F0%9D%97%8B%F0%9D%97%82%F0%9D%97%8C%F0%9D%96%BE+%F0%9D%96%BA%F0%9D%97%80%F0%9D%96%BA%F0%9D%97%82%F0%9D%97%87+!)](https://git.io/typing-svg)
