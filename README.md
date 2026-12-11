@@ -2,9 +2,9 @@
 
    [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&duration=1000&pause=1000&color=80439C&repeat=false&width=435&lines=AZURE+HAS+MY+WHOLE+HEART.!!)](https://git.io/typing-svg)
 
-## Call me Rody.
+   <img src="https://komarev.com/ghpvc/?username=Mraw1709&label=A%20s%20p%20e%20n%20%21%21.&color=654477&label_color=34303B&style=for-the-badge" width="150">
 
-<img src="https://komarev.com/ghpvc/?username=Mraw1709&label=A%20s%20p%20e%20n%20%21%21.&color=654477&label_color=34303B&style=for-the-badge" width="150">
+## Call me Rody.
 
 ---
 
