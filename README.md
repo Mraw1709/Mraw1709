@@ -27,7 +27,7 @@
 >𝗗𝗈𝗇'𝗍 𝗒𝗈𝗎 dare ִ 𝖼𝖺𝗅𝗅 𝗆𝖾 𝗒𝗈𝗎𝗋 𝖿𝗋𝗂𝖾𝗇𝖽.
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=25&duration=1000&pause=1000&color=562F8B&repeat=false&width=435&lines=%F0%9D%97%AC%F0%9D%97%A2%F0%9D%97%A8'%F0%9D%97%A5%F0%9D%97%98+%F0%9D%97%A1%F0%9D%97%A2%F0%9D%97%A7%F0%9D%97%9B%F0%9D%97%9C%F0%9D%97%A1%F0%9D%97%9A!!)](https://git.io/typing-svg)
->𝗙𝗂𝗇𝖺𝗅𝗅𝗒... ι'𝗏𝖾 been ִ 𝗐𝖺𝗂𝗍𝗂𝗇𝗀 𝖿𝗈𝗋 𝗍𝗁𝗂𝗌.
+>𝗙𝗂𝗇𝖺𝗅𝗅𝗒... i'𝗏𝖾 been ִ 𝗐𝖺𝗂𝗍𝗂𝗇𝗀 𝖿𝗈𝗋 𝗍𝗁𝗂𝗌.
 
 >ι'𝗅𝗅 𝗐𝗂𝗉𝖾 𝗍𝗁𝖺𝗍 𝗌𝗆𝗂𝗋𝗄 𝗈𝖿𝖿 𝗒𝗈𝗎𝗋 𝖿𝖺𝖼𝖾.
 
@@ -43,5 +43,5 @@
 <div align="center">
        . . . . . . . . . .
 
-<img src="Messenger_creation_1975823633796696.jpeg" width="1000">
+<img src="file_00000000fc1c8209ab257759a09fcf3d.png" width="200">
 </div>
