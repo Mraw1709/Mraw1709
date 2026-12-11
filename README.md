@@ -1,3 +1,7 @@
+<div align="center">
+
+   [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&duration=1000&pause=1000&color=80439C&repeat=false&width=435&lines=AZURE+HAS+MY+WHOLE+HEART.!!)](https://git.io/typing-svg)
+
 ## Call me Rody.
 
 ---
