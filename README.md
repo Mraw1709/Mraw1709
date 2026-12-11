@@ -1,16 +1,16 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**Mraw1709/Mraw1709** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p><font color="#A855F7">
+— 𝖥𝗋𝗈𝗆 𝗍𝗁𝖾 𝖽𝖾𝗉𝗍𝗁𝗌 , ι 𝖺𝗋𝗂𝗌𝖾 𝖺𝗀𝖺𝗂𝗇 !
+</font>
+</p>
 
-Here are some ideas to get you started:
+<br>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p>
+<font color="#7E22CE">
+𝖸𝗈𝗎 𝗐𝗂𝗅𝗅 𝖺𝗅𝗅 𝗉𝖺𝗒 𝗂𝗇 𝖻𝗅𝗈𝗈𝖽 , 𝖳𝖤𝖭 𝖥𝖮𝖫𝖣 !
+</font>
+</p>
+
+</div>
