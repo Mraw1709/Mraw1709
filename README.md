@@ -31,8 +31,17 @@
 
 >ι'𝗅𝗅 𝗐𝗂𝗉𝖾 𝗍𝗁𝖺𝗍 𝗌𝗆𝗂𝗋𝗄 𝗈𝖿𝖿 𝗒𝗈𝗎𝗋 𝖿𝖺𝖼𝖾.
 
+<pre>
+          . . . . . . . . .
+</pre>
+</div>
+
 <div align="center">
 <p align="center"><img src="./Messenger_creation_1685561266388898.webp " width="1500" alt="Animated banner">
 </p>
 
+<div align="center">
+       . . . . . . . . . .
 
+<img src="Messenger_creation_1975823633796696.jpeg" width="1000">
+</div>
