@@ -4,6 +4,8 @@
 
 ## Call me Rody.
 
+<img src="https://komarev.com/ghpvc/?username=Mraw1709&label=A%20s%20p%20e%20n%20%21%21.&color=654477&label_color=34303B&style=for-the-badge" width="150">
+
 ---
 
 ## About Me 
